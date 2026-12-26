@@ -1,0 +1,13 @@
+{
+  "name": "bolid",
+  "version": "1.1.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "description": "BOLID: arcade'owe wyścigi formuł na trzech torach Grand Prix i trzech torach arcade",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "bake": "node tools/bake.mjs",
+    "test": "node --test tests/sim.test.mjs tests/arcade.test.mjs tests/server.test.mjs"
+  }
+}
